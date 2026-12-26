@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi" format="2">
+  <advance width="290"/>
+  <unicode hex="0131"/>
+  <anchor x="197" y="538" name="top"/>
+  <anchor x="93" y="0" name="bottom"/>
+  <anchor x="183" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1" y="0" type="line"/>
+      <point x="184" y="0" type="line"/>
+      <point x="289" y="538" type="line"/>
+      <point x="106" y="538" type="line"/>
+    </contour>
+  </outline>
+</glyph>

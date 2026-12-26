@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sevensuperior" format="2">
+  <advance width="252"/>
+  <unicode hex="2077"/>
+  <outline>
+    <contour>
+      <point x="114" y="294" type="line"/>
+      <point x="115" y="423"/>
+      <point x="165" y="574"/>
+      <point x="232" y="655" type="curve"/>
+      <point x="232" y="700" type="line"/>
+      <point x="20" y="700" type="line"/>
+      <point x="20" y="651" type="line"/>
+      <point x="181" y="651" type="line"/>
+      <point x="119" y="579"/>
+      <point x="66" y="429"/>
+      <point x="62" y="294" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

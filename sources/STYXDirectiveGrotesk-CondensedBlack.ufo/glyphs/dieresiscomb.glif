@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb" format="2">
+  <unicode hex="0308"/>
+  <anchor x="0" y="499.05494505494505" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-164" y="566" type="line"/>
+      <point x="-14" y="566" type="line"/>
+      <point x="-14" y="697" type="line"/>
+      <point x="-164" y="697" type="line"/>
+    </contour>
+    <contour>
+      <point x="14" y="566" type="line"/>
+      <point x="164" y="566" type="line"/>
+      <point x="164" y="697" type="line"/>
+      <point x="14" y="697" type="line"/>
+    </contour>
+  </outline>
+</glyph>

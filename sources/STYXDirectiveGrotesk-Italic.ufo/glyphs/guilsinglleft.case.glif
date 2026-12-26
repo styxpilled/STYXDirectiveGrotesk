@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglleft.case" format="2">
+  <advance width="236"/>
+  <outline>
+    <contour>
+      <point x="241" y="510" type="line"/>
+      <point x="64" y="354" type="line"/>
+      <point x="64" y="354" type="line"/>
+      <point x="181" y="199" type="line"/>
+      <point x="196" y="278" type="line"/>
+      <point x="146" y="346" type="line"/>
+      <point x="223" y="413" type="line"/>
+    </contour>
+  </outline>
+</glyph>

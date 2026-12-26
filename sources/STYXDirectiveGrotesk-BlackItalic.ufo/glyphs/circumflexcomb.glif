@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="2">
+  <unicode hex="0302"/>
+  <anchor x="48" y="498" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-142" y="556" type="line"/>
+      <point x="14" y="556" type="line"/>
+      <point x="80" y="629" type="line"/>
+      <point x="118" y="556" type="line"/>
+      <point x="249" y="556" type="line"/>
+      <point x="164" y="704" type="line"/>
+      <point x="-1" y="704" type="line"/>
+    </contour>
+  </outline>
+</glyph>

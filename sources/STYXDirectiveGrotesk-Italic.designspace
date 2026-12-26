@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="opsz" name="Optical Size" minimum="12" maximum="28" default="28">
+      <labels>
+        <label uservalue="12" name="Text"/>
+        <label uservalue="28" name="Display" elidable="true"/>
+      </labels>
+    </axis>
+    <axis tag="wght" name="Weight" minimum="400" maximum="900" default="400">
+      <labels>
+        <label uservalue="400" name="Regular" elidable="true" linkeduservalue="700"/>
+        <label uservalue="500" name="Medium"/>
+        <label uservalue="600" name="Demi"/>
+        <label uservalue="700" name="Bold"/>
+        <label uservalue="800" name="Heavy"/>
+        <label uservalue="900" name="Black"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="STYXDirectiveGrotesk-Italic.ufo" name="Regular" familyname="STYX Directive Grotesk" stylename="Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-BlackItalic.ufo" name="Black" familyname="STYX Directive Grotesk" stylename="Black Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-TextItalic.ufo" name="Text Regular" familyname="STYX Directive Grotesk" stylename="Text Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-TextBlackItalic.ufo" name="Text Black" familyname="STYX Directive Grotesk" stylename="Text Black Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="STYXDirectiveGrotesk-Italic" familyname="STYX Directive Grotesk" stylename="Italic" filename="instances/STYXDirectiveGrotesk-Italic.ufo" postscriptfontname="STYXDirectiveGrotesk-Italic" stylemapfamilyname="STYX Directive Grotesk" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-MediumItalic" familyname="STYX Directive Grotesk" stylename="Medium Italic" filename="instances/STYXDirectiveGrotesk-MediumItalic.ufo" postscriptfontname="STYXDirectiveGrotesk-MediumItalic" stylemapfamilyname="STYX Directive Grotesk Medium" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-DemiItalic" familyname="STYX Directive Grotesk" stylename="Demi Italic" filename="instances/STYXDirectiveGrotesk-DemiItalic.ufo" postscriptfontname="STYXDirectiveGrotesk-DemiItalic" stylemapfamilyname="STYX Directive Grotesk Demi" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-BoldItalic" familyname="STYX Directive Grotesk" stylename="Bold Italic" filename="instances/STYXDirectiveGrotesk-BoldItalic.ufo" postscriptfontname="STYXDirectiveGrotesk-BoldItalic" stylemapfamilyname="STYX Directive Grotesk" stylemapstylename="bold italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-HeavyItalic" familyname="STYX Directive Grotesk" stylename="Heavy Italic" filename="instances/STYXDirectiveGrotesk-HeavyItalic.ufo" postscriptfontname="STYXDirectiveGrotesk-HeavyItalic" stylemapfamilyname="STYX Directive Grotesk Heavy" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-BlackItalic" familyname="STYX Directive Grotesk" stylename="Black Italic" filename="instances/STYXDirectiveGrotesk-BlackItalic.ufo" postscriptfontname="STYXDirectiveGrotesk-BlackItalic" stylemapfamilyname="STYX Directive Grotesk Black" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="28"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskText-Italic" familyname="STYX Directive Grotesk Text" stylename="Italic" filename="instances/STYXDirectiveGroteskText-Italic.ufo" postscriptfontname="STYXDirectiveGroteskText-Italic" stylemapfamilyname="STYX Directive Grotesk Text" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskText-MediumItalic" familyname="STYX Directive Grotesk Text" stylename="Medium Italic" filename="instances/STYXDirectiveGroteskText-MediumItalic.ufo" postscriptfontname="STYXDirectiveGroteskText-MediumItalic" stylemapfamilyname="STYX Directive Text Medium" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskText-DemiItalic" familyname="STYX Directive Grotesk Text" stylename="Demi Italic" filename="instances/STYXDirectiveGroteskText-DemiItalic.ufo" postscriptfontname="STYXDirectiveGroteskText-DemiItalic" stylemapfamilyname="STYX Directive Text Demi" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskText-BoldItalic" familyname="STYX Directive Grotesk Text" stylename="Bold Italic" filename="instances/STYXDirectiveGroteskText-BoldItalic.ufo" postscriptfontname="STYXDirectiveGroteskText-BoldItalic" stylemapfamilyname="STYX Directive Grotesk Text" stylemapstylename="bold italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskText-HeavyItalic" familyname="STYX Directive Grotesk Text" stylename="Heavy Italic" filename="instances/STYXDirectiveGroteskText-HeavyItalic.ufo" postscriptfontname="STYXDirectiveGroteskText-HeavyItalic" stylemapfamilyname="STYX Directive Text Heavy" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskText-BlackItalic" familyname="STYX Directive Grotesk Text" stylename="Black Italic" filename="instances/STYXDirectiveGroteskText-BlackItalic.ufo" postscriptfontname="STYXDirectiveGroteskText-BlackItalic" stylemapfamilyname="STYX Directive Text Black" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" xvalue="12"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

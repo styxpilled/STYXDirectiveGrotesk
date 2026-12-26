@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="braceright.math" format="2">
+  <advance width="370"/>
+  <outline>
+    <contour>
+      <point x="20" y="660" type="line"/>
+      <point x="78" y="660" type="line" smooth="yes"/>
+      <point x="90" y="660"/>
+      <point x="98" y="652"/>
+      <point x="98" y="640" type="curve" smooth="yes"/>
+      <point x="98" y="454" type="line" smooth="yes"/>
+      <point x="98" y="400"/>
+      <point x="163" y="354"/>
+      <point x="201" y="350" type="curve"/>
+      <point x="163" y="346"/>
+      <point x="98" y="300"/>
+      <point x="98" y="246" type="curve" smooth="yes"/>
+      <point x="98" y="60" type="line" smooth="yes"/>
+      <point x="98" y="48"/>
+      <point x="90" y="40"/>
+      <point x="78" y="40" type="curve" smooth="yes"/>
+      <point x="20" y="40" type="line"/>
+      <point x="20" y="-90" type="line"/>
+      <point x="150" y="-90" type="line" smooth="yes"/>
+      <point x="222" y="-90"/>
+      <point x="270" y="-42"/>
+      <point x="270" y="30" type="curve" smooth="yes"/>
+      <point x="270" y="215" type="line" smooth="yes"/>
+      <point x="270" y="267"/>
+      <point x="294" y="295"/>
+      <point x="350" y="295" type="curve"/>
+      <point x="350" y="405" type="line"/>
+      <point x="294" y="405"/>
+      <point x="270" y="433"/>
+      <point x="270" y="485" type="curve" smooth="yes"/>
+      <point x="270" y="670" type="line" smooth="yes"/>
+      <point x="270" y="742"/>
+      <point x="222" y="790"/>
+      <point x="150" y="790" type="curve" smooth="yes"/>
+      <point x="20" y="790" type="line"/>
+    </contour>
+  </outline>
+</glyph>

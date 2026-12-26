@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wdth" name="Width" minimum="75" maximum="125" default="100">
+      <labels>
+        <label uservalue="75" name="Condensed"/>
+        <label uservalue="100" name="Normal" elidable="true"/>
+        <label uservalue="125" name="Extended"/>
+      </labels>
+    </axis>
+    <axis tag="wght" name="Weight" minimum="400" maximum="900" default="400">
+      <labels>
+        <label uservalue="400" name="Regular" elidable="true" linkeduservalue="700"/>
+        <label uservalue="500" name="Medium"/>
+        <label uservalue="600" name="Demi"/>
+        <label uservalue="700" name="Bold"/>
+        <label uservalue="800" name="Heavy"/>
+        <label uservalue="900" name="Black"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="STYXDirectiveGrotesk-Regular.ufo" name="Regular" familyname="STYX Directive Grotesk" stylename="Regular">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-Black.ufo" name="Black" familyname="STYX Directive Grotesk" stylename="Black">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-CondensedRegular.ufo" name="Condensed Regular" familyname="STYX Directive Grotesk" stylename="Condensed Regular">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-CondensedBlack.ufo" name="Condensed Black" familyname="STYX Directive Grotesk" stylename="Condensed Black">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-ExtendedRegular.ufo" name="Extended Regular" familyname="STYX Directive Grotesk" stylename="Extended Regular">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="STYXDirectiveGrotesk-ExtendedBlack.ufo" name="Extended Black" familyname="STYX Directive Grotesk" stylename="Extended Black">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <variable-fonts>
+    <variable-font name="STYXDirectiveGroteskWidths">
+      <axis-subsets>
+        <axis-subset name="Width"/>
+        <axis-subset name="Weight"/>
+      </axis-subsets>
+      <lib>
+        <dict>
+          <key>public.fontInfo</key>
+          <dict>
+            <key>familyName</key>
+            <string>STYX Directive Grotesk Widths</string>
+          </dict>
+        </dict>
+      </lib>
+    </variable-font>
+  </variable-fonts>
+  <instances>
+    <instance name="STYXDirectiveGroteskCondensed-Regular" familyname="STYX Directive Grotesk Condensed" stylename="Regular" filename="instances/STYXDirectiveGroteskCondensed-Regular.ufo" postscriptfontname="STYXDirectiveGroteskCondensed-Regular" stylemapfamilyname="STYX Directive Cond" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskCondensed-Medium" familyname="STYX Directive Grotesk Condensed" stylename="Medium" filename="instances/STYXDirectiveGroteskCondensed-Medium.ufo" postscriptfontname="STYXDirectiveGroteskCondensed-Medium" stylemapfamilyname="STYX Directive Cond Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskCondensed-Demi" familyname="STYX Directive Grotesk Condensed" stylename="Demi" filename="instances/STYXDirectiveGroteskCondensed-Demi.ufo" postscriptfontname="STYXDirectiveGroteskCondensed-Demi" stylemapfamilyname="STYX Directive Cond Demi" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskCondensed-Bold" familyname="STYX Directive Grotesk Condensed" stylename="Bold" filename="instances/STYXDirectiveGroteskCondensed-Bold.ufo" postscriptfontname="STYXDirectiveGroteskCondensed-Bold" stylemapfamilyname="STYX Directive Cond" stylemapstylename="bold">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskCondensed-Heavy" familyname="STYX Directive Grotesk Condensed" stylename="Heavy" filename="instances/STYXDirectiveGroteskCondensed-Heavy.ufo" postscriptfontname="STYXDirectiveGroteskCondensed-Heavy" stylemapfamilyname="STYX Directive Cond Heavy" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskCondensed-Black" familyname="STYX Directive Grotesk Condensed" stylename="Black" filename="instances/STYXDirectiveGroteskCondensed-Black.ufo" postscriptfontname="STYXDirectiveGroteskCondensed-Black" stylemapfamilyname="STYX Directive Cond Black" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="75"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-Regular" familyname="STYX Directive Grotesk" stylename="Regular" filename="instances/STYXDirectiveGrotesk-Regular.ufo" postscriptfontname="STYXDirectiveGrotesk-Regular">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-Medium" familyname="STYX Directive Grotesk" stylename="Medium" filename="instances/STYXDirectiveGrotesk-Medium.ufo" postscriptfontname="STYXDirectiveGrotesk-Medium">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-Demi" familyname="STYX Directive Grotesk" stylename="Demi" filename="instances/STYXDirectiveGrotesk-Demi.ufo" postscriptfontname="STYXDirectiveGrotesk-Demi">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-Bold" familyname="STYX Directive Grotesk" stylename="Bold" filename="instances/STYXDirectiveGrotesk-Bold.ufo" postscriptfontname="STYXDirectiveGrotesk-Bold">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-Heavy" familyname="STYX Directive Grotesk" stylename="Heavy" filename="instances/STYXDirectiveGrotesk-Heavy.ufo" postscriptfontname="STYXDirectiveGrotesk-Heavy">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGrotesk-Black" familyname="STYX Directive Grotesk" stylename="Black" filename="instances/STYXDirectiveGrotesk-Black.ufo" postscriptfontname="STYXDirectiveGrotesk-Black">
+      <location>
+        <dimension name="Width" xvalue="100"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskExtended-Regular" familyname="STYX Directive Grotesk Extended" stylename="Regular" filename="instances/STYXDirectiveGroteskExtended-Regular.ufo" postscriptfontname="STYXDirectiveGroteskExtended-Regular">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskExtended-Medium" familyname="STYX Directive Grotesk Extended" stylename="Medium" filename="instances/STYXDirectiveGroteskExtended-Medium.ufo" postscriptfontname="STYXDirectiveGroteskExtended-Medium" stylemapfamilyname="STYX Directive Ext Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskExtended-Demi" familyname="STYX Directive Grotesk Extended" stylename="Demi" filename="instances/STYXDirectiveGroteskExtended-Demi.ufo" postscriptfontname="STYXDirectiveGroteskExtended-Demi" stylemapfamilyname="STYX Directive Ext Demi" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskExtended-Bold" familyname="STYX Directive Grotesk Extended" stylename="Bold" filename="instances/STYXDirectiveGroteskExtended-Bold.ufo" postscriptfontname="STYXDirectiveGroteskExtended-Bold">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskExtended-Heavy" familyname="STYX Directive Grotesk Extended" stylename="Heavy" filename="instances/STYXDirectiveGroteskExtended-Heavy.ufo" postscriptfontname="STYXDirectiveGroteskExtended-Heavy" stylemapfamilyname="STYX Directive Ext Heavy" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="STYXDirectiveGroteskExtended-Black" familyname="STYX Directive Grotesk Extended" stylename="Black" filename="instances/STYXDirectiveGroteskExtended-Black.ufo" postscriptfontname="STYXDirectiveGroteskExtended-Black" stylemapfamilyname="STYX Directive Ext Black" stylemapstylename="regular">
+      <location>
+        <dimension name="Width" xvalue="125"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

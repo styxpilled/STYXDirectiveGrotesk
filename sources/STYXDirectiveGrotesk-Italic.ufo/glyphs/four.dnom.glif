@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.dnom" format="2">
+  <advance width="341"/>
+  <outline>
+    <contour>
+      <point x="154" y="0" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="229" y="99" type="line"/>
+      <point x="292" y="99" type="line"/>
+      <point x="301" y="145" type="line"/>
+      <point x="238" y="145" type="line"/>
+      <point x="289" y="406" type="line"/>
+      <point x="231" y="406" type="line"/>
+      <point x="-1" y="150" type="line"/>
+      <point x="-11" y="99" type="line"/>
+      <point x="174" y="99" type="line"/>
+    </contour>
+    <contour>
+      <point x="52" y="145" type="line"/>
+      <point x="217" y="324" type="line"/>
+      <point x="183" y="145" type="line"/>
+    </contour>
+  </outline>
+</glyph>

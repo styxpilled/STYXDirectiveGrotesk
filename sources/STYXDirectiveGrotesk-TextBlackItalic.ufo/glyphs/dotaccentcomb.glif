@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentcomb" format="2">
+  <unicode hex="0307"/>
+  <anchor x="52" y="538" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-12" y="620" type="line"/>
+      <point x="149" y="620" type="line"/>
+      <point x="174" y="748" type="line"/>
+      <point x="13" y="748" type="line"/>
+    </contour>
+  </outline>
+</glyph>

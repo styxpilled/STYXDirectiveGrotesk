@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="radical" format="2">
+  <advance width="775"/>
+  <unicode hex="221A"/>
+  <outline>
+    <contour>
+      <point x="20" y="400" type="line"/>
+      <point x="20" y="250" type="line"/>
+      <point x="140" y="250" type="line"/>
+      <point x="255" y="0" type="line"/>
+      <point x="420" y="0" type="line"/>
+      <point x="541" y="560" type="line"/>
+      <point x="740" y="560" type="line"/>
+      <point x="740" y="700" type="line"/>
+      <point x="409" y="700" type="line"/>
+      <point x="312" y="257" type="line"/>
+      <point x="246" y="400" type="line"/>
+    </contour>
+  </outline>
+</glyph>

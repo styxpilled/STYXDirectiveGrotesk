@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="459"/>
+  <unicode hex="00AC"/>
+  <outline>
+    <contour>
+      <point x="40" y="318" type="line"/>
+      <point x="352" y="318" type="line"/>
+      <point x="352" y="183" type="line"/>
+      <point x="419" y="183" type="line"/>
+      <point x="419" y="382" type="line"/>
+      <point x="40" y="382" type="line"/>
+    </contour>
+  </outline>
+</glyph>

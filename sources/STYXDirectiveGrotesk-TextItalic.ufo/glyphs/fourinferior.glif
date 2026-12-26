@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourinferior" format="2">
+  <advance width="368"/>
+  <unicode hex="2084"/>
+  <outline>
+    <contour>
+      <point x="141" y="-110" type="line"/>
+      <point x="207" y="-110" type="line"/>
+      <point x="227" y="-9" type="line"/>
+      <point x="290" y="-9" type="line"/>
+      <point x="300" y="45" type="line"/>
+      <point x="237" y="45" type="line"/>
+      <point x="289" y="310" type="line"/>
+      <point x="220" y="310" type="line"/>
+      <point x="-18" y="51" type="line"/>
+      <point x="-30" y="-9" type="line"/>
+      <point x="161" y="-9" type="line"/>
+    </contour>
+    <contour>
+      <point x="41" y="45" type="line"/>
+      <point x="205" y="220" type="line"/>
+      <point x="171" y="45" type="line"/>
+    </contour>
+  </outline>
+</glyph>

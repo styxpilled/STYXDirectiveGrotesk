@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk[opsz,wght].woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Italic[opsz,wght].woff2") format("woff2");
+}

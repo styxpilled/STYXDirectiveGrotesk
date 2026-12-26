@@ -1,0 +1,263 @@
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 400;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 500;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-MediumItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 600;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Demi.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-DemiItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 700;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-BoldItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 800;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Heavy.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-HeavyItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 900;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-Black.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk";
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGrotesk-BlackItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 400;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 500;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-MediumItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 600;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-Demi.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-DemiItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 700;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-BoldItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 800;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-Heavy.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-HeavyItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 900;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-Black.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Text";
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskText-BlackItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Condensed";
+  font-weight: 400;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskCondensed-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Condensed";
+  font-weight: 500;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskCondensed-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Condensed";
+  font-weight: 600;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskCondensed-Demi.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Condensed";
+  font-weight: 700;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskCondensed-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Condensed";
+  font-weight: 800;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskCondensed-Heavy.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Condensed";
+  font-weight: 900;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskCondensed-Black.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Extended";
+  font-weight: 400;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskExtended-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Extended";
+  font-weight: 500;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskExtended-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Extended";
+  font-weight: 600;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskExtended-Demi.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Extended";
+  font-weight: 700;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskExtended-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Extended";
+  font-weight: 800;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskExtended-Heavy.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "STYX Directive Grotesk Extended";
+  font-weight: 900;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskExtended-Black.woff2") format("woff2");
+}

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.dnom" format="2">
+  <advance width="330"/>
+  <outline>
+    <contour>
+      <point x="311" y="304" type="line"/>
+      <point x="323" y="364"/>
+      <point x="270" y="416"/>
+      <point x="198" y="416" type="curve" smooth="yes"/>
+      <point x="110" y="416"/>
+      <point x="34" y="330"/>
+      <point x="9" y="202" type="curve" smooth="yes"/>
+      <point x="-14" y="80"/>
+      <point x="31" y="-10"/>
+      <point x="116" y="-10" type="curve" smooth="yes"/>
+      <point x="202" y="-10"/>
+      <point x="270" y="46"/>
+      <point x="287" y="132" type="curve" smooth="yes"/>
+      <point x="302" y="210"/>
+      <point x="255" y="269"/>
+      <point x="177" y="269" type="curve" smooth="yes"/>
+      <point x="142" y="269"/>
+      <point x="97" y="252"/>
+      <point x="71" y="219" type="curve"/>
+      <point x="81" y="298"/>
+      <point x="131" y="369"/>
+      <point x="189" y="369" type="curve" smooth="yes"/>
+      <point x="227" y="369"/>
+      <point x="258" y="362"/>
+      <point x="257" y="304" type="curve"/>
+    </contour>
+    <contour>
+      <point x="234" y="130" type="curve" smooth="yes"/>
+      <point x="223" y="76"/>
+      <point x="180" y="38"/>
+      <point x="129" y="38" type="curve" smooth="yes"/>
+      <point x="75" y="38"/>
+      <point x="50" y="72"/>
+      <point x="61" y="130" type="curve" smooth="yes"/>
+      <point x="71" y="184"/>
+      <point x="114" y="222"/>
+      <point x="165" y="222" type="curve" smooth="yes"/>
+      <point x="220" y="222"/>
+      <point x="245" y="188"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedcomb" format="2">
+  <anchor x="0" y="498" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-88" y="552" type="line"/>
+      <point x="74" y="552" type="line"/>
+      <point x="96" y="704" type="line"/>
+      <point x="-28" y="704" type="line"/>
+    </contour>
+  </outline>
+</glyph>

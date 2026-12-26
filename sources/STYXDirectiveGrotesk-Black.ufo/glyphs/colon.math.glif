@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon.math" format="2">
+  <advance width="280"/>
+  <outline>
+    <contour>
+      <point x="45" y="100" type="line"/>
+      <point x="235" y="100" type="line"/>
+      <point x="235" y="286" type="line"/>
+      <point x="45" y="286" type="line"/>
+    </contour>
+    <contour>
+      <point x="45" y="414" type="line"/>
+      <point x="235" y="414" type="line"/>
+      <point x="235" y="600" type="line"/>
+      <point x="45" y="600" type="line"/>
+    </contour>
+  </outline>
+</glyph>

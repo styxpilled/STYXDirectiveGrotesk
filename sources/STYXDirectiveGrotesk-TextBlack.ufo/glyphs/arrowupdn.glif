@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowupdn" format="2">
+  <advance width="553"/>
+  <unicode hex="2195"/>
+  <outline>
+    <contour>
+      <point x="347" y="505" type="line"/>
+      <point x="414" y="437" type="line"/>
+      <point x="513" y="537" type="line"/>
+      <point x="277" y="774" type="line"/>
+      <point x="40" y="537" type="line"/>
+      <point x="139" y="437" type="line"/>
+      <point x="207" y="505" type="line"/>
+      <point x="207" y="195" type="line"/>
+      <point x="139" y="263" type="line"/>
+      <point x="40" y="163" type="line"/>
+      <point x="277" y="-74" type="line"/>
+      <point x="513" y="163" type="line"/>
+      <point x="414" y="263" type="line"/>
+      <point x="347" y="195" type="line"/>
+    </contour>
+  </outline>
+</glyph>

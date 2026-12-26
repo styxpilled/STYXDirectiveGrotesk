@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemetleft.case" format="2">
+  <advance width="522"/>
+  <outline>
+    <contour>
+      <point x="251" y="564" type="line"/>
+      <point x="40" y="350" type="line"/>
+      <point x="40" y="350" type="line"/>
+      <point x="251" y="136" type="line"/>
+      <point x="251" y="307" type="line"/>
+      <point x="198" y="350" type="line"/>
+      <point x="251" y="393" type="line"/>
+    </contour>
+    <contour>
+      <point x="482" y="564" type="line"/>
+      <point x="271" y="350" type="line"/>
+      <point x="271" y="350" type="line"/>
+      <point x="482" y="136" type="line"/>
+      <point x="482" y="307" type="line"/>
+      <point x="429" y="350" type="line"/>
+      <point x="482" y="393" type="line"/>
+    </contour>
+  </outline>
+</glyph>

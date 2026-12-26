@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j.round" format="2">
+  <advance width="246"/>
+  <anchor x="82" y="506" name="top"/>
+  <anchor x="82" y="0" name="bottom"/>
+  <anchor x="166" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="80" y="506" type="line"/>
+      <point x="80" y="18" type="line" smooth="yes"/>
+      <point x="80" y="-58"/>
+      <point x="61" y="-81"/>
+      <point x="-10" y="-76" type="curve"/>
+      <point x="-10" y="-139" type="line"/>
+      <point x="12" y="-143"/>
+      <point x="39" y="-145"/>
+      <point x="58" y="-145" type="curve" smooth="yes"/>
+      <point x="143" y="-145"/>
+      <point x="166" y="-96"/>
+      <point x="166" y="5" type="curve" smooth="yes"/>
+      <point x="166" y="506" type="line"/>
+    </contour>
+    <contour>
+      <point x="174" y="650" type="curve" smooth="yes"/>
+      <point x="174" y="678"/>
+      <point x="151" y="701"/>
+      <point x="123" y="701" type="curve" smooth="yes"/>
+      <point x="95" y="701"/>
+      <point x="72" y="678"/>
+      <point x="72" y="650" type="curve" smooth="yes"/>
+      <point x="72" y="622"/>
+      <point x="95" y="599"/>
+      <point x="123" y="599" type="curve" smooth="yes"/>
+      <point x="151" y="599"/>
+      <point x="174" y="622"/>
+    </contour>
+  </outline>
+</glyph>

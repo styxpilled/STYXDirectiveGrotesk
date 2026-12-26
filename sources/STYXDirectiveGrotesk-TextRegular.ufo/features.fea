@@ -1,0 +1,241 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+feature ccmp {
+    sub i' [gravecomb acutecomb circumflexcomb tildecomb macroncomb brevecomb dotaccentcomb dieresiscomb ringcomb hungarumlautcomb caroncomb] by dotlessi;
+    sub j' [gravecomb acutecomb circumflexcomb tildecomb macroncomb brevecomb dotaccentcomb dieresiscomb ringcomb hungarumlautcomb caroncomb] by dotlessj;
+} ccmp;
+
+feature numr {
+    sub zero by zerosuperior;
+    sub one by onesuperior;
+    sub two by twosuperior;
+    sub three by threesuperior;
+    sub four by foursuperior;
+    sub five by fivesuperior;
+    sub six by sixsuperior;
+    sub seven by sevensuperior;
+    sub eight by eightsuperior;
+    sub nine by ninesuperior;
+} numr;
+
+feature dnom {
+    sub zero by zero.dnom;
+    sub one by one.dnom;
+    sub two by two.dnom;
+    sub three by three.dnom;
+    sub four by four.dnom;
+    sub five by five.dnom;
+    sub six by six.dnom;
+    sub seven by seven.dnom;
+    sub eight by eight.dnom;
+    sub nine by nine.dnom;
+} dnom;
+
+feature frac {
+    lookup bar { sub slash by fraction; } bar;
+    lookup up { sub [zero one two three four five six seven eight nine] by [zerosuperior onesuperior twosuperior threesuperior foursuperior fivesuperior sixsuperior sevensuperior eightsuperior ninesuperior]; } up;
+    lookup down { sub [fraction zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom] [zerosuperior onesuperior twosuperior threesuperior foursuperior fivesuperior sixsuperior sevensuperior eightsuperior ninesuperior]' by [zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom]; } down;
+} frac;
+
+feature sups {
+    sub zero by zerosuperior;
+    sub one by onesuperior;
+    sub two by twosuperior;
+    sub three by threesuperior;
+    sub four by foursuperior;
+    sub five by fivesuperior;
+    sub six by sixsuperior;
+    sub seven by sevensuperior;
+    sub eight by eightsuperior;
+    sub nine by ninesuperior;
+} sups;
+
+feature subs {
+    sub zero by zeroinferior;
+    sub one by oneinferior;
+    sub two by twoinferior;
+    sub three by threeinferior;
+    sub four by fourinferior;
+    sub five by fiveinferior;
+    sub six by sixinferior;
+    sub seven by seveninferior;
+    sub eight by eightinferior;
+    sub nine by nineinferior;
+} subs;
+
+feature sinf {
+    sub zero by zeroinferior;
+    sub one by oneinferior;
+    sub two by twoinferior;
+    sub three by threeinferior;
+    sub four by fourinferior;
+    sub five by fiveinferior;
+    sub six by sixinferior;
+    sub seven by seveninferior;
+    sub eight by eightinferior;
+    sub nine by nineinferior;
+} sinf;
+
+feature ordn {
+    sub a by ordfeminine;
+    sub o by ordmasculine;
+} ordn;
+
+feature tnum {
+    sub zero by zero.tf;
+    sub one by one.tf;
+    sub two by two.tf;
+    sub three by three.tf;
+    sub four by four.tf;
+    sub five by five.tf;
+    sub six by six.tf;
+    sub seven by seven.tf;
+    sub eight by eight.tf;
+    sub nine by nine.tf;
+} tnum;
+
+feature case {
+    sub hyphen by hyphen.case;
+    sub endash by endash.case;
+    sub emdash by emdash.case;
+    sub guilsinglleft by guilsinglleft.case;
+    sub guilsinglright by guilsinglright.case;
+    sub guillemetleft by guillemetleft.case;
+    sub guillemetright by guillemetright.case;
+    sub at by at.case;
+    sub exclamdown by exclamdown.case;
+    sub questiondown by questiondown.case;
+    sub parenleft by parenleft.math;
+    sub parenright by parenright.math;
+    sub bracketleft by bracketleft.math;
+    sub bracketright by bracketright.math;
+    sub braceleft by braceleft.math;
+    sub braceright by braceright.math;
+} case;
+
+feature ss01 {
+    featureNames { name "Math"; };
+    sub colon by colon.math;
+    sub asciitilde by asciitilde.math;
+    sub asterisk by asterisk.math;
+    sub parenleft by parenleft.math;
+    sub parenright by parenright.math;
+    sub bracketleft by bracketleft.math;
+    sub bracketright by bracketright.math;
+    sub braceleft by braceleft.math;
+    sub braceright by braceright.math;
+    sub hyphen by minus;
+} ss01;
+
+feature kern {
+    # Automatic Code
+    lookup elision { pos [L Lacute Lcaron uni013B] [quoteright quotesingle quoteright.round]' 60 [A Aring Aacute Abreve Acircumflex Adieresis Adieresis.round Agrave Amacron Aogonek Atilde]; } elision;
+} kern;
+
+feature zero {
+    sub zero by zero.slash;
+    sub zero.tf by zero.slash.tf;
+} zero;
+
+feature ss02 {
+    featureNames { name "Single-storey a"; };
+    sub a by a.single;
+    sub aacute by aacute.single;
+    sub abreve by abreve.single;
+    sub acircumflex by acircumflex.single;
+    sub adieresis by adieresis.single;
+    sub agrave by agrave.single;
+    sub amacron by amacron.single;
+    sub aogonek by aogonek.single;
+    sub aring by aring.single;
+    sub atilde by atilde.single;
+} ss02;
+
+feature ss03 {
+    featureNames { name "Straight-legged R"; };
+    sub R by R.leg;
+    sub Racute by Racute.leg;
+    sub Rcaron by Rcaron.leg;
+} ss03;
+
+feature ss04 {
+    featureNames { name "G without stem"; };
+    sub G by G.plain;
+    sub Gbreve by Gbreve.plain;
+    sub uni0122 by uni0122.plain;
+    sub Gdotaccent by Gdotaccent.plain;
+    sub Gcircumflex by Gcircumflex.plain;
+} ss04;
+
+feature ss05 {
+    featureNames { name "l with tail"; };
+    sub l by l.tail;
+    sub lslash by lslash.tail;
+    sub ldot by ldot.tail;
+    sub lacute by lacute.tail;
+    sub lcaron by lcaron.tail;
+    sub uni013C by uni013C.tail;
+} ss05;
+
+feature ss06 {
+    featureNames { name "Round dots"; };
+    sub period by period.round;
+    sub colon by colon.round;
+    sub colon.math by colon.math.round;
+    sub ellipsis by ellipsis.round;
+    sub periodcentered by periodcentered.round;
+    sub exclam by exclam.round;
+    sub question by question.round;
+    sub exclamdown by exclamdown.round;
+    sub questiondown by questiondown.round;
+    sub exclamdown.case by exclamdown.case.round;
+    sub questiondown.case by questiondown.case.round;
+    sub divide by divide.round;
+    sub i by i.round;
+    sub j by j.round;
+    sub ij by ij.round;
+    sub Ldot by Ldot.round;
+    sub ldot by ldot.round;
+    sub ldot.tail by ldot.tail.round;
+    sub comma by comma.round;
+    sub semicolon by semicolon.round;
+    sub quotesinglbase by quotesinglbase.round;
+    sub quoteright by quoteright.round;
+    sub quoteleft by quoteleft.round;
+    sub quotedblbase by quotedblbase.round;
+    sub quotedblright by quotedblright.round;
+    sub quotedblleft by quotedblleft.round;
+    sub dieresis by dieresis.round;
+    sub dotaccent by dotaccent.round;
+    sub dieresiscomb by dieresiscomb.round;
+    sub dieresiscomb.case by dieresiscomb.case.round;
+    sub dotaccentcomb by dotaccentcomb.round;
+    sub dotaccentcomb.case by dotaccentcomb.case.round;
+    sub Adieresis by Adieresis.round;
+    sub Cdotaccent by Cdotaccent.round;
+    sub Edieresis by Edieresis.round;
+    sub Edotaccent by Edotaccent.round;
+    sub Gdotaccent by Gdotaccent.round;
+    sub Idieresis by Idieresis.round;
+    sub Idotaccent by Idotaccent.round;
+    sub Odieresis by Odieresis.round;
+    sub Udieresis by Udieresis.round;
+    sub Wdieresis by Wdieresis.round;
+    sub Ydieresis by Ydieresis.round;
+    sub Zdotaccent by Zdotaccent.round;
+    sub adieresis by adieresis.round;
+    sub cdotaccent by cdotaccent.round;
+    sub edieresis by edieresis.round;
+    sub edotaccent by edotaccent.round;
+    sub gdotaccent by gdotaccent.round;
+    sub idieresis by idieresis.round;
+    sub iogonek by iogonek.round;
+    sub odieresis by odieresis.round;
+    sub udieresis by udieresis.round;
+    sub wdieresis by wdieresis.round;
+    sub ydieresis by ydieresis.round;
+    sub zdotaccent by zdotaccent.round;
+    sub Gdotaccent.plain by Gdotaccent.plain.round;
+    sub adieresis.single by adieresis.single.round;
+} ss06;

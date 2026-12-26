@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlautcomb.case" format="2">
+  <anchor x="88" y="700" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-30" y="758" type="line"/>
+      <point x="84" y="758" type="line"/>
+      <point x="208" y="892" type="line"/>
+      <point x="94" y="892" type="line"/>
+    </contour>
+    <contour>
+      <point x="114" y="758" type="line"/>
+      <point x="228" y="758" type="line"/>
+      <point x="352" y="892" type="line"/>
+      <point x="238" y="892" type="line"/>
+    </contour>
+  </outline>
+</glyph>

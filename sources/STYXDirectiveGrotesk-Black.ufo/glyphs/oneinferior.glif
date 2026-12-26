@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oneinferior" format="2">
+  <advance width="227"/>
+  <unicode hex="2081"/>
+  <outline>
+    <contour>
+      <point x="95" y="-110" type="line"/>
+      <point x="202" y="-110" type="line"/>
+      <point x="202" y="296" type="line"/>
+      <point x="122" y="296" type="line"/>
+      <point x="110" y="245"/>
+      <point x="71" y="213"/>
+      <point x="15" y="207" type="curve"/>
+      <point x="15" y="130" type="line"/>
+      <point x="95" y="130" type="line"/>
+    </contour>
+  </outline>
+</glyph>

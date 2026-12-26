@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "STYX Directive Grotesk Widths";
+  font-weight: 400 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url("STYXDirectiveGroteskWidths[wdth,wght].woff2") format("woff2");
+}
